@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Lingkungan Virtual Python
+venv/
+env/
+ENV/
+
+# Berkas Konfigurasi Lingkungan Sensitif
+.env
+
+# Berkas Basis Data Lokal
+*.sqlite
+*.db
+
+# Berkas Sementara & Log Uji
+scratch/
+*.xml
+*.log
+
+# Editor & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
