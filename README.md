@@ -1,4 +1,4 @@
-# [NAMA TOOLS] — Pinterest Mobile Scraper & Dashboard
+# Pinterest Scrapper — Pinterest Mobile Scraper & Dashboard
 
 Proyek tugas mata kuliah Kelompok 3 (Sistem Teknologi Informasi).
 Aplikasi otomasi scraping mobile Pinterest berbasis Python (ADB + uiautomator2) serta Web Dashboard lokal berbasis Flask dengan autentikasi berlogin.
