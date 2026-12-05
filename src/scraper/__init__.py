@@ -1,0 +1,3 @@
+"""
+Modul Inisialisasi Paket Scraper.
+"""

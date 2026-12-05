@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block title %}Data Pin{% endblock %}
+
+{% block content %}
+<h1>📋 Daftar Pin</h1>
+
+<!-- Form pencarian (FR-16) -->
+<form method="GET" action="{{ url_for('pins') }}" class="search-form">
+    <input type="text" name="q" value="{{ query }}"
+           placeholder="Cari berdasarkan judul, deskripsi, atau username..."
+           class="search-input">
+    <button type="submit" class="btn btn-primary">🔍 Cari</button>
+    {% if query %}
+    <a href="{{ url_for('pins') }}" class="btn btn-secondary">✕ Reset</a>
+    {% endif %}
+</form>
+
+{% if query %}
+<p class="search-info">Menampilkan {{ pins|length }} hasil untuk "<strong>{{ query }}</strong>"</p>
+{% else %}
+<p class="search-info">Total: <strong>{{ pins|length }}</strong> pin</p>
+{% endif %}
+
+{% if pins %}
+<div class="table-wrapper">
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Pin ID</th>
+                <th>Keyword</th>
+                <th>Judul</th>
+                <th>Username</th>
+                <th>Reaksi</th>
+                <th>Komentar</th>
+                <th>Waktu Scraping</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for pin in pins %}
+            <tr>
+                <td>{{ loop.index }}</td>
+                <td class="mono">{{ pin.pin_id[:8] }}…</td>
+                <td>{{ pin.keyword or '—' }}</td>
+                <td>{{ pin.judul or '—' }}</td>
+                <td>{{ pin.username or '—' }}</td>
+                <td>{{ pin.reaksi or '—' }}</td>
+                <td>{{ pin.jumlah_komentar if pin.jumlah_komentar is not none else '—' }}</td>
+                <td class="mono">{{ pin.scraped_at[:19] if pin.scraped_at else '—' }}</td>
+                <td><a href="{{ url_for('pin_detail', pin_id=pin.pin_id) }}" class="btn btn-sm">Detail</a></td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% else %}
+<div class="empty-state">
+    <p>😔 Tidak ada data pin yang ditemukan.</p>
+</div>
+{% endif %}
+{% endblock %}

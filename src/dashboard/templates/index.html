@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Beranda{% endblock %}
+
+{% block content %}
+<h1>📊 Ringkasan Statistik</h1>
+<p class="page-desc">Ikhtisar data hasil scraping Pinterest.</p>
+
+<div class="stats-grid">
+    <div class="stat-card">
+        <div class="stat-icon">📌</div>
+        <div class="stat-value">{{ stats.total_pins }}</div>
+        <div class="stat-label">Total Pin</div>
+    </div>
+    <div class="stat-card">
+        <div class="stat-icon">💬</div>
+        <div class="stat-value">{{ stats.total_comments }}</div>
+        <div class="stat-label">Total Komentar</div>
+    </div>
+    <div class="stat-card">
+        <div class="stat-icon">🕒</div>
+        <div class="stat-value stat-time">{{ stats.last_scraped[:19] if stats.last_scraped else '—' }}</div>
+        <div class="stat-label">Scraping Terakhir</div>
+    </div>
+</div>
+
+<div class="quick-actions">
+    <h2>Aksi Cepat</h2>
+    <div class="action-buttons">
+        <a href="{{ url_for('pins') }}" class="btn btn-primary">📋 Lihat Data Pin</a>
+        <a href="{{ url_for('export_pins_csv') }}" class="btn btn-secondary">⬇ Ekspor Pin (CSV)</a>
+        <a href="{{ url_for('export_comments_csv') }}" class="btn btn-secondary">⬇ Ekspor Komentar (CSV)</a>
+        <a href="{{ url_for('export_json') }}" class="btn btn-secondary">⬇ Ekspor Semua (JSON)</a>
+    </div>
+</div>
+{% endblock %}

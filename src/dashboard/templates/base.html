@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Dashboard{% endblock %} — Pinterest Scraper</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Navigasi utama -->
+    <nav class="navbar">
+        <div class="nav-brand">📌 Pinterest Scraper Dashboard</div>
+        {% if session.get('user') %}
+        <div class="nav-links">
+            <a href="{{ url_for('index') }}" class="{% if request.endpoint == 'index' %}active{% endif %}">Beranda</a>
+            <a href="{{ url_for('pins') }}" class="{% if request.endpoint == 'pins' %}active{% endif %}">Data Pin</a>
+            <div class="nav-user">
+                <span>👤 {{ session['user'] }}</span>
+                <a href="{{ url_for('logout') }}" class="btn-logout">Logout</a>
+            </div>
+        </div>
+        {% endif %}
+    </nav>
+
+    <!-- Pesan flash -->
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    <div class="flash-container">
+        {% for category, message in messages %}
+        <div class="flash flash-{{ category }}">{{ message }}</div>
+        {% endfor %}
+    </div>
+    {% endif %}
+    {% endwith %}
+
+    <!-- Konten utama -->
+    <main class="container">
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>Kelompok 3 — Tugas Mata Kuliah STI &copy; 2026</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}Detail Pin{% endblock %}
+
+{% block content %}
+<a href="{{ url_for('pins') }}" class="back-link">← Kembali ke Daftar Pin</a>
+
+<h1>📌 Detail Pin</h1>
+
+<div class="detail-card">
+    <table class="detail-table">
+        <tr><th>Pin ID</th><td class="mono">{{ pin.pin_id }}</td></tr>
+        <tr><th>URL Pin</th>
+            <td>
+                {% if pin.pin_url %}
+                <a href="{{ pin.pin_url }}" target="_blank" rel="noopener">{{ pin.pin_url }}</a>
+                {% else %}—{% endif %}
+            </td>
+        </tr>
+        <tr><th>Keyword</th><td>{{ pin.keyword or '—' }}</td></tr>
+        <tr><th>Judul</th><td>{{ pin.judul or '—' }}</td></tr>
+        <tr><th>Deskripsi</th><td>{{ pin.deskripsi or '—' }}</td></tr>
+        <tr><th>Username</th><td>{{ pin.username or '—' }}</td></tr>
+        <tr><th>User ID</th><td>{{ pin.user_id or '—' }}</td></tr>
+        <tr><th>Board</th><td>{{ pin.board or '—' }}</td></tr>
+        <tr><th>Tanggal</th><td>{{ pin.tanggal or '—' }}</td></tr>
+        <tr><th>Reaksi</th><td>{{ pin.reaksi or '—' }}</td></tr>
+        <tr><th>Jumlah Komentar</th><td>{{ pin.jumlah_komentar if pin.jumlah_komentar is not none else '—' }}</td></tr>
+        <tr><th>Waktu Scraping</th><td class="mono">{{ pin.scraped_at or '—' }}</td></tr>
+    </table>
+</div>
+
+<h2>💬 Komentar ({{ comments|length }})</h2>
+
+{% if comments %}
+<div class="comments-list">
+    {% for comment in comments %}
+    <div class="comment-card">
+        <div class="comment-header">
+            <strong>{{ comment.comment_username or 'Anonim' }}</strong>
+            <span class="comment-time">{{ comment.waktu_komentar or '—' }}</span>
+        </div>
+        <div class="comment-body">{{ comment.isi_komentar or '—' }}</div>
+        <div class="comment-meta">
+            <span class="mono">ID: {{ comment.comment_id[:8] }}…</span>
+            {% if comment.comment_user_id %}
+            <span>User ID: {{ comment.comment_user_id }}</span>
+            {% endif %}
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="empty-state">
+    <p>Tidak ada komentar untuk pin ini.</p>
+</div>
+{% endif %}
+{% endblock %}
