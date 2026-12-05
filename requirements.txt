@@ -1,0 +1,5 @@
+# Pustaka Utama Scraper & Dashboard Mobile Pinterest
+uiautomator2>=3.7.0
+adbutils>=2.11.0
+Flask>=3.0.0
+Werkzeug>=3.0.0
