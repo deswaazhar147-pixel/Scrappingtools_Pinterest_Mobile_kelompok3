@@ -59,12 +59,30 @@ def search_keyword(device: u2.Device, keyword: str) -> bool:
     return False
 
 
+PIN_CELL_RESOURCE_IDS = (
+    "com.pinterest:id/lego_pin_grid_cell_id",
+    "com.pinterest:id/pin_rep_id",
+)
+
+
+def _find_pin_cells(device: u2.Device):
+    """Mengembalikan selector cell pin pertama yang ditemukan di layar."""
+    for res_id in PIN_CELL_RESOURCE_IDS:
+        cells = device(resourceId=res_id)
+        if cells.count > 0:
+            return cells
+    return None
+
+
 def get_visible_pin_cells(device: u2.Device) -> List[Tuple[int, str]]:
     """
     Mengambil indeks dan deskripsi pin yang terlihat di layar hasil pencarian,
     mengabaikan iklan bersponsor.
     """
-    cells = device(resourceId="com.pinterest:id/lego_pin_grid_cell_id")
+    cells = _find_pin_cells(device)
+    if cells is None:
+        return []
+
     valid_pins = []
     for i in range(cells.count):
         try:
@@ -84,15 +102,16 @@ def open_pin_by_desc_or_index(device: u2.Device, desc: str, index: int) -> bool:
     """
     try:
         # Coba klik langsung dengan selector deskripsi
-        target = device(resourceId="com.pinterest:id/lego_pin_grid_cell_id", description=desc)
-        if target.exists:
-            target.click()
-            apply_ethical_delay(2.0, 3.5)
-            return True
+        for res_id in PIN_CELL_RESOURCE_IDS:
+            target = device(resourceId=res_id, description=desc)
+            if target.exists:
+                target.click()
+                apply_ethical_delay(2.0, 3.5)
+                return True
 
         # Fallback ke indeks
-        cells = device(resourceId="com.pinterest:id/lego_pin_grid_cell_id")
-        if index < cells.count:
+        cells = _find_pin_cells(device)
+        if cells is not None and index < cells.count:
             cells[index].click()
             apply_ethical_delay(2.0, 3.5)
             return True
