@@ -202,6 +202,16 @@ def export_json():
 # ── Entrypoint ────────────────────────────────────────────────────────────
 
 if __name__ == "__main__":
+    # Pastikan stdout/stderr aman jika dijalankan tanpa console (pythonw.exe)
+    if sys.stdout is None:
+        sys.stdout = open(os.devnull, "w", encoding="utf-8")
+    elif hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    if sys.stderr is None:
+        sys.stderr = open(os.devnull, "w", encoding="utf-8")
+    elif hasattr(sys.stderr, "reconfigure"):
+        sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+
     # Inisialisasi database dan impor data saat pertama kali dijalankan
     print("Menginisialisasi database...")
     init_db()
@@ -209,11 +219,11 @@ if __name__ == "__main__":
     if os.path.exists(DATA_JSON):
         print(f"Mengimpor data dari {DATA_JSON}...")
         result = import_scraped_data(DATA_JSON)
-        print(f"  → {result['pins']} pin, {result['comments']} komentar di database.")
+        print(f"  -> {result['pins']} pin, {result['comments']} komentar di database.")
     else:
-        print(f"⚠ File {DATA_JSON} tidak ditemukan. Dashboard dimulai tanpa data.")
+        print(f"[!] File {DATA_JSON} tidak ditemukan. Dashboard dimulai tanpa data.")
 
     port = int(os.environ.get("PORT", 5000))
-    print(f"\n🌐 Dashboard berjalan di http://127.0.0.1:{port}")
-    print("   Tekan Ctrl+C untuk menghentikan.\n")
+    print(f"\nDashboard berjalan di http://127.0.0.1:{port}")
+    print("Tekan Ctrl+C untuk menghentikan.\n")
     app.run(host="127.0.0.1", port=port, debug=True)

@@ -22,6 +22,9 @@ DATABASE_PATH = os.environ.get(
 def get_connection(db_path: str | None = None) -> sqlite3.Connection:
     """Membuat koneksi ke database SQLite."""
     path = db_path or DATABASE_PATH
+    if path != ":memory:":
+        # Pastikan direktori induk database tersedia sebelum membuka koneksi
+        Path(path).parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(path)
     conn.row_factory = sqlite3.Row  # agar hasil kueri bisa diakses via nama kolom
     conn.execute("PRAGMA journal_mode=WAL")
