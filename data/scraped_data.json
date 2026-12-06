@@ -461,6 +461,20 @@
       "reaksi": "46",
       "jumlah_komentar": 1,
       "scraped_at": "2026-12-06T20:22:34.944089"
+    },
+    {
+      "pin_id": "f52d7fc94b0bec80",
+      "pin_url": null,
+      "keyword": "jakarta",
+      "judul": "Jakarta Indonesia",
+      "deskripsi": null,
+      "username": null,
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "21",
+      "jumlah_komentar": 3,
+      "scraped_at": "2026-12-06T20:23:38.330349"
     }
   ],
   "comments": [
@@ -1273,6 +1287,33 @@
       "isi_komentar": "✋🥹🤚 peak",
       "waktu_komentar": "1 hari lalu",
       "scraped_at": "2026-12-06T20:22:41.102995"
+    },
+    {
+      "comment_id": "83502296cbd188f0",
+      "pin_id": "f52d7fc94b0bec80",
+      "comment_username": "Yunissa",
+      "comment_user_id": null,
+      "isi_komentar": "Kak aku boleh izin gunakan foto kakak untuk kebutuhan background postingan IG",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-06T20:23:43.620931"
+    },
+    {
+      "comment_id": "1ce8b49336799ded",
+      "pin_id": "f52d7fc94b0bec80",
+      "comment_username": "maroa",
+      "comment_user_id": null,
+      "isi_komentar": "Ini asli kan kak?, klo asli izin pake",
+      "waktu_komentar": "5 bulan lalu",
+      "scraped_at": "2026-12-06T20:23:43.620931"
+    },
+    {
+      "comment_id": "3620cf7a5aa4572d",
+      "pin_id": "f52d7fc94b0bec80",
+      "comment_username": "Sara",
+      "comment_user_id": null,
+      "isi_komentar": "i was there before and it was ELITEEEEE",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-06T20:23:43.620931"
     }
   ]
 }
