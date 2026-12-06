@@ -447,6 +447,20 @@
       "reaksi": "10",
       "jumlah_komentar": 0,
       "scraped_at": "2026-12-06T20:22:26.264976"
+    },
+    {
+      "pin_id": "1fee22a9a754844a",
+      "pin_url": null,
+      "keyword": "gojo satoru",
+      "judul": null,
+      "deskripsi": null,
+      "username": "☆Park_soe_yun♡",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "46",
+      "jumlah_komentar": 1,
+      "scraped_at": "2026-12-06T20:22:34.944089"
     }
   ],
   "comments": [
@@ -1250,6 +1264,15 @@
       "isi_komentar": "Halo",
       "waktu_komentar": "3 bulan lalu",
       "scraped_at": "2026-12-06T17:41:17.025693"
+    },
+    {
+      "comment_id": "a5d04dd6e8a1ddca",
+      "pin_id": "1fee22a9a754844a",
+      "comment_username": "Jared",
+      "comment_user_id": null,
+      "isi_komentar": "✋🥹🤚 peak",
+      "waktu_komentar": "1 hari lalu",
+      "scraped_at": "2026-12-06T20:22:41.102995"
     }
   ]
 }
