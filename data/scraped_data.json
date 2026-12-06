@@ -405,6 +405,20 @@
       "reaksi": "556",
       "jumlah_komentar": 10,
       "scraped_at": "2026-12-06T17:40:06.341436"
+    },
+    {
+      "pin_id": "cbc7826d0a8c6a5c",
+      "pin_url": null,
+      "keyword": "wallpaper kece",
+      "judul": null,
+      "deskripsi": null,
+      "username": "Rita Sugiarto",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "62",
+      "jumlah_komentar": 2,
+      "scraped_at": "2026-12-06T17:41:11.542769"
     }
   ],
   "comments": [
@@ -1199,6 +1213,15 @@
       "isi_komentar": "🤗💛",
       "waktu_komentar": "3 bulan lalu",
       "scraped_at": "2026-12-06T17:40:12.366114"
+    },
+    {
+      "comment_id": "52f10121e2faf04b",
+      "pin_id": "cbc7826d0a8c6a5c",
+      "comment_username": "B4G4S",
+      "comment_user_id": null,
+      "isi_komentar": "Halo",
+      "waktu_komentar": "3 bulan lalu",
+      "scraped_at": "2026-12-06T17:41:17.025693"
     }
   ]
 }
