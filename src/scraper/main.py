@@ -92,11 +92,15 @@ def run_scraper(keyword: str, max_pins: int = DEFAULT_MAX_PINS,
             pin_comments = []
             if pin_data.get("jumlah_komentar") and pin_data["jumlah_komentar"] > 0:
                 print("  [KOMENTAR] Mencoba membuka panel komentar...", flush=True)
-                open_comments_panel(device)
-                pin_comments = extract_comments_list(device, pin_data["pin_id"])
+                panel_opened = open_comments_panel(device)
+                pin_comments = extract_comments_list(
+                    device, pin_data["pin_id"], allow_scroll=panel_opened
+                )
                 print(f"  [KOMENTAR] Berhasil mengekstrak {len(pin_comments)} komentar.", flush=True)
             else:
-                pin_comments = extract_comments_list(device, pin_data["pin_id"])
+                pin_comments = extract_comments_list(
+                    device, pin_data["pin_id"], allow_scroll=False
+                )
                 if pin_comments:
                     print(f"  [KOMENTAR] Terbaca {len(pin_comments)} komentar inline.", flush=True)
 
