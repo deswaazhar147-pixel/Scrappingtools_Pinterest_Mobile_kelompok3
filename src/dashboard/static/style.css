@@ -12,7 +12,7 @@
 }
 
 body {
-    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
     background: #f0f2f5;
     color: #1a1a2e;
     line-height: 1.6;
@@ -46,9 +46,19 @@ a:hover {
 }
 
 .nav-brand {
-    font-weight: 700;
-    font-size: 1.15rem;
+    font-family: "Outfit", "Segoe UI", sans-serif;
+    font-weight: 800;
+    font-size: 1.35rem;
+    letter-spacing: 0.5px;
     color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
+}
+
+.brand-accent {
+    color: #ff6b81;
 }
 
 .nav-links {
@@ -252,13 +262,12 @@ a:hover {
 }
 
 .stat-card {
-    background: #e60023;
-    color: #fff;
+    background: #fff;
     padding: 1.5rem;
     border-radius: 12px;
     text-align: center;
-    box-shadow: 0 2px 12px rgba(230, 0, 35, 0.25);
-    border-top: 3px solid #ad081b;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+    border-top: 3px solid #e60023;
 }
 
 .stat-icon {
@@ -269,7 +278,7 @@ a:hover {
 .stat-value {
     font-size: 2.2rem;
     font-weight: 700;
-    color: #fff;
+    color: #e60023;
 }
 
 .stat-time {
@@ -278,7 +287,7 @@ a:hover {
 }
 
 .stat-label {
-    color: rgba(255, 255, 255, 0.9);
+    color: #888;
     font-size: 0.9rem;
     margin-top: 0.3rem;
 }
