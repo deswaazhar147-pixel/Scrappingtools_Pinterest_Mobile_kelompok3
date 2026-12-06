@@ -321,6 +321,20 @@
       "reaksi": "989",
       "jumlah_komentar": 17,
       "scraped_at": "2026-12-06T17:31:09.674754"
+    },
+    {
+      "pin_id": "feb24be2600cb2f4",
+      "pin_url": null,
+      "keyword": "gojo satoru",
+      "judul": "Satoru Gojo.",
+      "deskripsi": null,
+      "username": "yuki",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "4,1 rb",
+      "jumlah_komentar": 104,
+      "scraped_at": "2026-12-06T17:31:55.733573"
     }
   ],
   "comments": [
@@ -575,6 +589,105 @@
       "isi_komentar": "tuff",
       "waktu_komentar": "2 bulan lalu",
       "scraped_at": "2026-12-06T17:31:15.194065"
+    },
+    {
+      "comment_id": "99284de75f7cdba5",
+      "pin_id": "feb24be2600cb2f4",
+      "comment_username": "Honored one",
+      "comment_user_id": null,
+      "isi_komentar": "'Thx for pfp'",
+      "waktu_komentar": "10 bulan lalu",
+      "scraped_at": "2026-12-06T17:32:01.523215"
+    },
+    {
+      "comment_id": "d5363f4f19a280df",
+      "pin_id": "feb24be2600cb2f4",
+      "comment_username": "yuki",
+      "comment_user_id": null,
+      "isi_komentar": "😄",
+      "waktu_komentar": "10 bulan lalu",
+      "scraped_at": "2026-12-06T17:32:01.523215"
+    },
+    {
+      "comment_id": "b14e4e0639cabf29",
+      "pin_id": "feb24be2600cb2f4",
+      "comment_username": "eclipse_saihaan",
+      "comment_user_id": null,
+      "isi_komentar": "holy goat",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-06T17:32:01.523215"
+    },
+    {
+      "comment_id": "8e50072a8ccf429d",
+      "pin_id": "feb24be2600cb2f4",
+      "comment_username": "KingPLAYER",
+      "comment_user_id": null,
+      "isi_komentar": "give me ID please",
+      "waktu_komentar": "7 bulan lalu",
+      "scraped_at": "2026-12-06T17:32:01.523215"
+    },
+    {
+      "comment_id": "7d1b1ee1b6d8cc7d",
+      "pin_id": "feb24be2600cb2f4",
+      "comment_username": "nhekv44a10l",
+      "comment_user_id": null,
+      "isi_komentar": "Nice",
+      "waktu_komentar": "7 bulan lalu",
+      "scraped_at": "2026-12-06T17:32:01.523215"
+    },
+    {
+      "comment_id": "8731a28099ec0d31",
+      "pin_id": "feb24be2600cb2f4",
+      "comment_username": "Ben",
+      "comment_user_id": null,
+      "isi_komentar": "Love it ❤️",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-06T17:32:01.523215"
+    },
+    {
+      "comment_id": "0b2559861552045c",
+      "pin_id": "feb24be2600cb2f4",
+      "comment_username": "Miguel",
+      "comment_user_id": null,
+      "isi_komentar": "Alguém me ensina a botar a foto de perfil",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-06T17:32:01.523215"
+    },
+    {
+      "comment_id": "9cd971f340c19719",
+      "pin_id": "feb24be2600cb2f4",
+      "comment_username": "Daniel Cesar",
+      "comment_user_id": null,
+      "isi_komentar": "Vou usar de foto do zap",
+      "waktu_komentar": "7 bulan lalu",
+      "scraped_at": "2026-12-06T17:32:01.523215"
+    },
+    {
+      "comment_id": "7e80a373e2e0a032",
+      "pin_id": "feb24be2600cb2f4",
+      "comment_username": "Gabriel",
+      "comment_user_id": null,
+      "isi_komentar": "Muito bonito perfeito que é isso.👀 👀",
+      "waktu_komentar": "7 bulan lalu",
+      "scraped_at": "2026-12-06T17:32:01.523215"
+    },
+    {
+      "comment_id": "8da1622a17949fea",
+      "pin_id": "feb24be2600cb2f4",
+      "comment_username": "Liz Francesca",
+      "comment_user_id": null,
+      "isi_komentar": "Wow que sigma",
+      "waktu_komentar": "7 bulan lalu",
+      "scraped_at": "2026-12-06T17:32:01.523215"
+    },
+    {
+      "comment_id": "f515028cf170ae2e",
+      "pin_id": "feb24be2600cb2f4",
+      "comment_username": "Francisco",
+      "comment_user_id": null,
+      "isi_komentar": "Yi do",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-06T17:32:01.523215"
     }
   ]
 }
