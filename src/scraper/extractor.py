@@ -61,20 +61,46 @@ def extract_pin_metadata(device: u2.Device, keyword: str, pin_hint: Optional[str
 
     # 3. Ekstraksi jumlah reaksi
     reaksi = None
-    reaction_elem = device(resourceId="com.pinterest:id/pin_reaction_count_simple")
-    if reaction_elem.exists:
-        reaksi = sanitize_text(reaction_elem.get_text())
+    for res_id in (
+        "com.pinterest:id/pin_reaction_count_simple",
+        "com.pinterest:id/reaction_count",
+    ):
+        reaction_elem = device(resourceId=res_id)
+        if reaction_elem.exists:
+            reaksi = sanitize_text((reaction_elem.get_text() or "").replace("\xa0", " "))
+            if reaksi:
+                break
+
+    if not reaksi:
+        reaction_desc_elem = device(descriptionMatches=r"(?i)^\d[\d.,]*\s*reaksi.*")
+        if reaction_desc_elem.exists:
+            desc = reaction_desc_elem.info.get("contentDescription") or ""
+            m = re.search(r"(\d[\d.,]*(?:\s*(?:rb|jt|k|m))?)\s*reaksi", desc, re.IGNORECASE)
+            if m:
+                reaksi = sanitize_text(m.group(1))
 
     # 4. Ekstraksi jumlah komentar
     jumlah_komentar = None
-    comment_elem = device(resourceId="com.pinterest:id/comment")
-    if comment_elem.exists:
-        txt = comment_elem.get_text() or ""
-        digits = re.findall(r"\d+", txt)
-        if digits:
-            jumlah_komentar = int(digits[0])
-        elif "komentar" in txt.lower():
-            jumlah_komentar = 0
+    for res_id in (
+        "com.pinterest:id/comment",
+        "com.pinterest:id/action_module_comments_icon",
+    ):
+        comment_elem = device(resourceId=res_id)
+        if comment_elem.exists:
+            txt = comment_elem.get_text() or ""
+            if not txt:
+                child_tv = comment_elem.child(className="android.widget.TextView")
+                if child_tv.exists:
+                    txt = child_tv.get_text() or ""
+            if not txt:
+                txt = comment_elem.info.get("contentDescription") or ""
+            digits = re.findall(r"\d+", txt)
+            if digits:
+                jumlah_komentar = int(digits[0])
+                break
+            elif "komentar" in txt.lower():
+                jumlah_komentar = 0
+                break
 
     # 5. Identifier unik pin (pin_id)
     id_source = f"{username}_{judul}_{pin_hint}_{scraped_at}"
