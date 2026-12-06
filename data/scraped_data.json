@@ -475,6 +475,20 @@
       "reaksi": "21",
       "jumlah_komentar": 3,
       "scraped_at": "2026-12-06T20:23:38.330349"
+    },
+    {
+      "pin_id": "497d9d49f91e2412",
+      "pin_url": null,
+      "keyword": "jakarta",
+      "judul": null,
+      "deskripsi": null,
+      "username": null,
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "33",
+      "jumlah_komentar": 24,
+      "scraped_at": "2026-12-06T20:24:05.747912"
     }
   ],
   "comments": [
@@ -1314,6 +1328,141 @@
       "isi_komentar": "i was there before and it was ELITEEEEE",
       "waktu_komentar": "6 bulan lalu",
       "scraped_at": "2026-12-06T20:23:43.620931"
+    },
+    {
+      "comment_id": "fbc28a07d7a7889e",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "jesi🍁",
+      "comment_user_id": null,
+      "isi_komentar": "Ijin repost buat konten website kak🙏🏻",
+      "waktu_komentar": "2 tahun lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "6e5dd93117055627",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "haha",
+      "comment_user_id": null,
+      "isi_komentar": "kak izin repost buat konten terima kasih",
+      "waktu_komentar": "2 tahun lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "c17efa9c6f770b2f",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "scarlet",
+      "comment_user_id": null,
+      "isi_komentar": "indahnya kota negara ku",
+      "waktu_komentar": "5 tahun lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "aa0b7045a933dfb7",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "Zeepow",
+      "comment_user_id": null,
+      "isi_komentar": "izin pakai fotonya ya kaaaa, Terima kasih",
+      "waktu_komentar": "2 tahun lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "48f6397eda3c3cf4",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "jhyn",
+      "comment_user_id": null,
+      "isi_komentar": "ijin sv kak...terimakasiiiii🙏🏻🙂.",
+      "waktu_komentar": "2 bulan lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "63e30e929067cf76",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "Pembinaan",
+      "comment_user_id": null,
+      "isi_komentar": "izin save ka, terima kasih 🙏",
+      "waktu_komentar": "3 bulan lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "d520166815eff2ad",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "sheilaajja",
+      "comment_user_id": null,
+      "isi_komentar": "Izin save kaka btw makasih",
+      "waktu_komentar": "3 bulan lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "5f2d42fd5f99b6fa",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "senjana",
+      "comment_user_id": null,
+      "isi_komentar": "Izin save ya kak",
+      "waktu_komentar": "2 bulan lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "3861778c3cf98475",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "Alwi",
+      "comment_user_id": null,
+      "isi_komentar": "izin buat di tempel di web",
+      "waktu_komentar": "4 tahun lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "c01178f0c2bbdee9",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "Fakhira",
+      "comment_user_id": null,
+      "isi_komentar": "ijin pake ya ka",
+      "waktu_komentar": "2 tahun lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "9d21cb3c7ca1cf02",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "Dwi",
+      "comment_user_id": null,
+      "isi_komentar": "izin save kk ...trima ksh",
+      "waktu_komentar": "5 bulan lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "6404f21e27bacd73",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "Muhammad",
+      "comment_user_id": null,
+      "isi_komentar": "izin buat tempel di web kak",
+      "waktu_komentar": "2 tahun lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "1267b010c9eaa1f5",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "Juan Oktaviani",
+      "comment_user_id": null,
+      "isi_komentar": "Izin save ya ka",
+      "waktu_komentar": "2 tahun lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "f72d0ff5e92e8471",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "Fitri",
+      "comment_user_id": null,
+      "isi_komentar": "ijin save and share thanks",
+      "waktu_komentar": "2 tahun lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
+    },
+    {
+      "comment_id": "7ab1e597c15551f0",
+      "pin_id": "497d9d49f91e2412",
+      "comment_username": "immanuel",
+      "comment_user_id": null,
+      "isi_komentar": "Izin save dan pakai🙏",
+      "waktu_komentar": "2 tahun lalu",
+      "scraped_at": "2026-12-06T20:24:11.305542"
     }
   ]
 }
