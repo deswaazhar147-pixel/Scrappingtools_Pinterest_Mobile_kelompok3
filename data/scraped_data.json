@@ -279,6 +279,20 @@
       "reaksi": "1,9 rb",
       "jumlah_komentar": 68,
       "scraped_at": "2026-12-06T17:16:11.189596"
+    },
+    {
+      "pin_id": "a12e59202ef9f507",
+      "pin_url": null,
+      "keyword": "gojo satoru",
+      "judul": "Satoru Gojo.",
+      "deskripsi": null,
+      "username": "yuki",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "4,1 rb",
+      "jumlah_komentar": 104,
+      "scraped_at": "2026-12-06T17:16:34.384775"
     }
   ],
   "comments": [
@@ -398,6 +412,33 @@
       "isi_komentar": "영상에 출처남기고 쓰겠습니다",
       "waktu_komentar": "3 minggu lalu",
       "scraped_at": "2026-11-23T17:28:19.983822"
+    },
+    {
+      "comment_id": "658bb7b218d54206",
+      "pin_id": "a12e59202ef9f507",
+      "comment_username": "agua",
+      "comment_user_id": null,
+      "isi_komentar": "'Thx for pfp'",
+      "waktu_komentar": "7 bulan lalu",
+      "scraped_at": "2026-12-06T17:16:38.763451"
+    },
+    {
+      "comment_id": "a04b96db04d655e8",
+      "pin_id": "a12e59202ef9f507",
+      "comment_username": "Honored one",
+      "comment_user_id": null,
+      "isi_komentar": "😄",
+      "waktu_komentar": "10 bulan lalu",
+      "scraped_at": "2026-12-06T17:16:38.763451"
+    },
+    {
+      "comment_id": "51ef71da98f0d97c",
+      "pin_id": "a12e59202ef9f507",
+      "comment_username": "yuki",
+      "comment_user_id": null,
+      "isi_komentar": "holy goat",
+      "waktu_komentar": "10 bulan lalu",
+      "scraped_at": "2026-12-06T17:16:38.763451"
     }
   ]
 }
