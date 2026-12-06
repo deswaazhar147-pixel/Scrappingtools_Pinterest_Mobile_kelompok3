@@ -55,6 +55,18 @@ app.secret_key = os.environ.get("SECRET_KEY", "dev-secret-key-ganti-di-produksi"
 
 # Path ke file JSON hasil scraping
 DATA_JSON = str(Path(__file__).resolve().parent.parent.parent / "data" / "scraped_data.json")
+_last_json_mtime: float | None = None
+
+
+def _sync_json_if_updated() -> None:
+    """Sinkronkan data JSON terbaru ke SQLite jika file berubah sejak sinkronisasi terakhir."""
+    global _last_json_mtime
+    if app.testing or not os.path.exists(DATA_JSON):
+        return
+    mtime = os.path.getmtime(DATA_JSON)
+    if _last_json_mtime is None or mtime > _last_json_mtime:
+        import_scraped_data(DATA_JSON)
+        _last_json_mtime = mtime
 
 
 # ── Dekorator login_required ─────────────────────────────────────────────
@@ -111,6 +123,7 @@ def logout():
 @login_required
 def index():
     """Halaman utama dashboard — ringkasan statistik (FR-13)."""
+    _sync_json_if_updated()
     stats = get_stats()
     return render_template("index.html", stats=stats)
 
@@ -119,6 +132,7 @@ def index():
 @login_required
 def pins():
     """Daftar semua pin dalam tabel (FR-14) dengan pencarian (FR-16)."""
+    _sync_json_if_updated()
     query = request.args.get("q", "").strip()
     if query:
         pin_list = search_pins(query)
