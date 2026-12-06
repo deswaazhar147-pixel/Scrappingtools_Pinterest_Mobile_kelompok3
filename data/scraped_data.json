@@ -349,6 +349,20 @@
       "reaksi": null,
       "jumlah_komentar": null,
       "scraped_at": "2026-12-06T17:32:47.592920"
+    },
+    {
+      "pin_id": "caf90fffcecb417f",
+      "pin_url": null,
+      "keyword": "eifel",
+      "judul": null,
+      "deskripsi": null,
+      "username": null,
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "2,2 rb",
+      "jumlah_komentar": 25,
+      "scraped_at": "2026-12-06T17:35:00.742357"
     }
   ],
   "comments": [
@@ -702,6 +716,132 @@
       "isi_komentar": "Yi do",
       "waktu_komentar": "8 bulan lalu",
       "scraped_at": "2026-12-06T17:32:01.523215"
+    },
+    {
+      "comment_id": "373e73fe01a05065",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "delarevue",
+      "comment_user_id": null,
+      "isi_komentar": "In case anyone missed the first fashion rearvue on Paris, here it is: https://delarevue.wordpress.com/2025/12/08/the-most-fashionable-landmarks-another-poi-award-granted-by-fashion-hall-of-delarevue/",
+      "waktu_komentar": "11 bulan lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
+    },
+    {
+      "comment_id": "d36dbc652ddefb6d",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "⭐️",
+      "comment_user_id": null,
+      "isi_komentar": "so Aesthetic ❤️",
+      "waktu_komentar": "1 tahun lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
+    },
+    {
+      "comment_id": "8af3558029658647",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "Lana",
+      "comment_user_id": null,
+      "isi_komentar": "So beautiful!",
+      "waktu_komentar": "12 bulan lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
+    },
+    {
+      "comment_id": "3606758ccc91e377",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "aruu",
+      "comment_user_id": null,
+      "isi_komentar": "Love it! ❤",
+      "waktu_komentar": "11 bulan lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
+    },
+    {
+      "comment_id": "399776798cbce403",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "GIRL",
+      "comment_user_id": null,
+      "isi_komentar": "Slayyyy",
+      "waktu_komentar": "4 bulan lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
+    },
+    {
+      "comment_id": "0174e6e4fef34ae0",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "lord",
+      "comment_user_id": null,
+      "isi_komentar": "Hey sweetie",
+      "waktu_komentar": "1 tahun lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
+    },
+    {
+      "comment_id": "68c5829a39a2fda5",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "Hemp CBD Healthcare",
+      "comment_user_id": null,
+      "isi_komentar": "*Taps save*",
+      "waktu_komentar": "1 tahun lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
+    },
+    {
+      "comment_id": "c9a805f32e06f70a",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "sarah",
+      "comment_user_id": null,
+      "isi_komentar": "It’s giving miraculous",
+      "waktu_komentar": "5 bulan lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
+    },
+    {
+      "comment_id": "a13a85e7aef68a0a",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "Hemp CBD Healthcare",
+      "comment_user_id": null,
+      "isi_komentar": "Love it! ❤",
+      "waktu_komentar": "1 tahun lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
+    },
+    {
+      "comment_id": "2ba1981646d12d1c",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "Evan",
+      "comment_user_id": null,
+      "isi_komentar": "Love it! ❤",
+      "waktu_komentar": "1 tahun lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
+    },
+    {
+      "comment_id": "5fdc95e485c03c34",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "Davy",
+      "comment_user_id": null,
+      "isi_komentar": "Paris, ville lumière, où la Tour Eiffel scintille comme un cœur battant dans la nuit. ✨❤",
+      "waktu_komentar": "11 bulan lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
+    },
+    {
+      "comment_id": "48d2647396bda9fe",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "Yocheved",
+      "comment_user_id": null,
+      "isi_komentar": "הייי ערב טוב!!!",
+      "waktu_komentar": "11 bulan lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
+    },
+    {
+      "comment_id": "67999c637915ca55",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "Pv",
+      "comment_user_id": null,
+      "isi_komentar": "Очень классно",
+      "waktu_komentar": "1 bulan lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
+    },
+    {
+      "comment_id": "a0ab2eafed9998ed",
+      "pin_id": "caf90fffcecb417f",
+      "comment_username": "Hemp CBD Healthcare",
+      "comment_user_id": null,
+      "isi_komentar": "Goals 🙌",
+      "waktu_komentar": "1 tahun lalu",
+      "scraped_at": "2026-12-06T17:35:05.846276"
     }
   ]
 }
