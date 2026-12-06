@@ -265,6 +265,20 @@
       "reaksi": null,
       "jumlah_komentar": null,
       "scraped_at": "2026-12-06T17:12:27.706120"
+    },
+    {
+      "pin_id": "3fb66a6c73c400ab",
+      "pin_url": null,
+      "keyword": "gojo satoru",
+      "judul": null,
+      "deskripsi": null,
+      "username": "Monique e Rafael Amor maior",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "1,9 rb",
+      "jumlah_komentar": 68,
+      "scraped_at": "2026-12-06T17:16:11.189596"
     }
   ],
   "comments": [
