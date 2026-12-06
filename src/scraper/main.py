@@ -31,7 +31,7 @@ def run_scraper(keyword: str, max_pins: int = DEFAULT_MAX_PINS,
         effective_keyword = FALLBACK_KEYWORD
 
     print("=" * 60, flush=True)
-    print(f"Memulai Scraping Mobile Pinterest (Kelompok 11)", flush=True)
+    print(f"Memulai Scraping Mobile Pinterest (Kelompok 3)", flush=True)
     print(f"Kata Kunci    : {effective_keyword}", flush=True)
     print(f"Target Kuota  : {max_pins} Pin", flush=True)
     print(f"Perangkat     : {serial or 'Auto-detect'}", flush=True)
@@ -145,7 +145,7 @@ def run_scraper(keyword: str, max_pins: int = DEFAULT_MAX_PINS,
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Tools Scraping Mobile Pinterest via USB (Kelompok 11)")
+    parser = argparse.ArgumentParser(description="Tools Scraping Mobile Pinterest via USB (Kelompok 3)")
     parser.add_argument("--keyword", type=str, default=DEFAULT_KEYWORD,
                         help="Kata kunci topik pencarian Pinterest")
     parser.add_argument("--limit", type=int, default=DEFAULT_MAX_PINS,
