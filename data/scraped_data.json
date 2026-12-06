@@ -307,6 +307,20 @@
       "reaksi": "2,8 rb",
       "jumlah_komentar": 108,
       "scraped_at": "2026-12-06T17:16:51.605783"
+    },
+    {
+      "pin_id": "b2daf5d11e06ae07",
+      "pin_url": null,
+      "keyword": "gojo satoru",
+      "judul": "• 𝙂𝙤𝙟𝙤 𝙈𝙖𝙣𝙜𝙖, Berisi: gojo manga icon",
+      "deskripsi": null,
+      "username": "AMNESSIYA",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "989",
+      "jumlah_komentar": 17,
+      "scraped_at": "2026-12-06T17:31:09.674754"
     }
   ],
   "comments": [
@@ -489,6 +503,78 @@
       "isi_komentar": "Gojo my husband mencioned🤍💙",
       "waktu_komentar": "6 bulan lalu",
       "scraped_at": "2026-12-06T17:16:56.113786"
+    },
+    {
+      "comment_id": "e52ede01d9985f77",
+      "pin_id": "b2daf5d11e06ae07",
+      "comment_username": "Master",
+      "comment_user_id": null,
+      "isi_komentar": "Why does drawing it takes so long",
+      "waktu_komentar": "1 hari lalu",
+      "scraped_at": "2026-12-06T17:31:15.194065"
+    },
+    {
+      "comment_id": "c7823cf4d0b1d4f5",
+      "pin_id": "b2daf5d11e06ae07",
+      "comment_username": "Ramo",
+      "comment_user_id": null,
+      "isi_komentar": "oh May gad",
+      "waktu_komentar": "2 tahun lalu",
+      "scraped_at": "2026-12-06T17:31:15.194065"
+    },
+    {
+      "comment_id": "bbf7ebe7bec5c0e7",
+      "pin_id": "b2daf5d11e06ae07",
+      "comment_username": "editor",
+      "comment_user_id": null,
+      "isi_komentar": "pls in green screen",
+      "waktu_komentar": "2 tahun lalu",
+      "scraped_at": "2026-12-06T17:31:15.194065"
+    },
+    {
+      "comment_id": "5ac7d6c81bc8042c",
+      "pin_id": "b2daf5d11e06ae07",
+      "comment_username": "Tu",
+      "comment_user_id": null,
+      "isi_komentar": "¡Me encanta! ❤",
+      "waktu_komentar": "1 tahun lalu",
+      "scraped_at": "2026-12-06T17:31:15.194065"
+    },
+    {
+      "comment_id": "c1c044560b38c2aa",
+      "pin_id": "b2daf5d11e06ae07",
+      "comment_username": "neiw8se1gnm3ejenmxbb",
+      "comment_user_id": null,
+      "isi_komentar": "El chico que me gusta me dio un dibujo de esto jeje 😭",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-06T17:31:15.194065"
+    },
+    {
+      "comment_id": "84aabcad96b863e4",
+      "pin_id": "b2daf5d11e06ae07",
+      "comment_username": "Gu Marshmallow",
+      "comment_user_id": null,
+      "isi_komentar": "perfeito",
+      "waktu_komentar": "2 tahun lalu",
+      "scraped_at": "2026-12-06T17:31:15.194065"
+    },
+    {
+      "comment_id": "ca3f82df0fd3ed02",
+      "pin_id": "b2daf5d11e06ae07",
+      "comment_username": "Brunel",
+      "comment_user_id": null,
+      "isi_komentar": "yeah why",
+      "waktu_komentar": "1 hari lalu",
+      "scraped_at": "2026-12-06T17:31:15.194065"
+    },
+    {
+      "comment_id": "4a17743335825999",
+      "pin_id": "b2daf5d11e06ae07",
+      "comment_username": "Sahota",
+      "comment_user_id": null,
+      "isi_komentar": "tuff",
+      "waktu_komentar": "2 bulan lalu",
+      "scraped_at": "2026-12-06T17:31:15.194065"
     }
   ]
 }
