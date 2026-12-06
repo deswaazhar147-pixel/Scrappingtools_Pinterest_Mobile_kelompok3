@@ -293,6 +293,20 @@
       "reaksi": "4,1 rb",
       "jumlah_komentar": 104,
       "scraped_at": "2026-12-06T17:16:34.384775"
+    },
+    {
+      "pin_id": "cb3018f0a608824a",
+      "pin_url": null,
+      "keyword": "gojo satoru",
+      "judul": null,
+      "deskripsi": null,
+      "username": "Ao12_YunJae",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "2,8 rb",
+      "jumlah_komentar": 108,
+      "scraped_at": "2026-12-06T17:16:51.605783"
     }
   ],
   "comments": [
@@ -439,6 +453,42 @@
       "isi_komentar": "holy goat",
       "waktu_komentar": "10 bulan lalu",
       "scraped_at": "2026-12-06T17:16:38.763451"
+    },
+    {
+      "comment_id": "0d9151083e30827a",
+      "pin_id": "cb3018f0a608824a",
+      "comment_username": "Toni🎀🥲✌️",
+      "comment_user_id": null,
+      "isi_komentar": "where is his forehead?",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-06T17:16:56.113786"
+    },
+    {
+      "comment_id": "02197beedcc13f5c",
+      "pin_id": "cb3018f0a608824a",
+      "comment_username": "scarlet",
+      "comment_user_id": null,
+      "isi_komentar": "Gojo's so hot",
+      "waktu_komentar": "4 bulan lalu",
+      "scraped_at": "2026-12-06T17:16:56.113786"
+    },
+    {
+      "comment_id": "afab286384e6e9fb",
+      "pin_id": "cb3018f0a608824a",
+      "comment_username": "Blu_jay",
+      "comment_user_id": null,
+      "isi_komentar": "I’m dressing up as him for Halloween ( Girls don’t chase me 🥹)",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-06T17:16:56.113786"
+    },
+    {
+      "comment_id": "7890470bd76aaea5",
+      "pin_id": "cb3018f0a608824a",
+      "comment_username": "Slowcoremilo",
+      "comment_user_id": null,
+      "isi_komentar": "Gojo my husband mencioned🤍💙",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-06T17:16:56.113786"
     }
   ]
 }
