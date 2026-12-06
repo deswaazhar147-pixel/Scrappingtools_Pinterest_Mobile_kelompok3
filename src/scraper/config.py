@@ -10,8 +10,10 @@ DEFAULT_KEYWORD = "[KEYWORD/TOPIK SCRAPING]"
 # Kata kunci default fallback jika placeholder belum diganti pengguna
 FALLBACK_KEYWORD = "nature"
 
-# Kuota pengambilan pin per sesi
+# Kuota pengambilan pin dan komentar per sesi
 DEFAULT_MAX_PINS = 5
+MAX_COMMENT_SCROLLS = 3
+MAX_COMMENTS_PER_PIN = 15
 
 # Jeda acak antar aksi (Etika Scraping: minimal 2 detik)
 MIN_DELAY_SECONDS = 2.0

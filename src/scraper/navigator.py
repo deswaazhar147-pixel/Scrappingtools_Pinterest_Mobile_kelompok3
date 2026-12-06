@@ -134,11 +134,33 @@ def open_comments_panel(device: u2.Device) -> bool:
         if sel.exists:
             try:
                 sel.click()
-                apply_ethical_delay(1.5, 2.5)
+                # Tunggu daftar komentar muncul (maksimal 5 detik)
+                deadline = time.time() + 5.0
+                while time.time() < deadline:
+                    if (
+                        device(resourceId="com.pinterest:id/user_name").exists
+                        or device(resourceId="com.pinterest:id/comment_text").exists
+                    ):
+                        break
+                    time.sleep(0.4)
+                apply_ethical_delay(0.8, 1.5)
                 return True
             except Exception:
                 pass
     return False
+
+
+def scroll_comments_panel(device: u2.Device) -> None:
+    """
+    Menggulir panel komentar secara singkat ke bawah agar komentar berikutnya termuat.
+    """
+    ensure_app_foreground(device)
+    width, height = device.window_size()
+    x = int(width * 0.5)
+    start_y = int(height * 0.78)
+    end_y = int(height * 0.42)
+    device.swipe(x, start_y, x, end_y, 0.3)
+    apply_ethical_delay(1.0, 2.0)
 
 
 def ensure_search_results_screen(device: u2.Device, max_tries: int = 5) -> bool:
