@@ -252,12 +252,13 @@ a:hover {
 }
 
 .stat-card {
-    background: #fff;
+    background: #e60023;
+    color: #fff;
     padding: 1.5rem;
     border-radius: 12px;
     text-align: center;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
-    border-top: 3px solid #e60023;
+    box-shadow: 0 2px 12px rgba(230, 0, 35, 0.25);
+    border-top: 3px solid #ad081b;
 }
 
 .stat-icon {
@@ -268,7 +269,7 @@ a:hover {
 .stat-value {
     font-size: 2.2rem;
     font-weight: 700;
-    color: #e60023;
+    color: #fff;
 }
 
 .stat-time {
@@ -277,7 +278,7 @@ a:hover {
 }
 
 .stat-label {
-    color: #888;
+    color: rgba(255, 255, 255, 0.9);
     font-size: 0.9rem;
     margin-top: 0.3rem;
 }
