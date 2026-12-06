@@ -391,6 +391,20 @@
       "reaksi": "510",
       "jumlah_komentar": 11,
       "scraped_at": "2026-12-06T17:38:45.803757"
+    },
+    {
+      "pin_id": "7cf15ce94be882b7",
+      "pin_url": null,
+      "keyword": "wallpaper kece",
+      "judul": null,
+      "deskripsi": null,
+      "username": "Italo dos Santos Rodrigues",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "556",
+      "jumlah_komentar": 10,
+      "scraped_at": "2026-12-06T17:40:06.341436"
     }
   ],
   "comments": [
@@ -1104,6 +1118,87 @@
       "isi_komentar": "🔥",
       "waktu_komentar": "1 bulan lalu",
       "scraped_at": "2026-12-06T17:38:52.134680"
+    },
+    {
+      "comment_id": "776a814699f2453d",
+      "pin_id": "7cf15ce94be882b7",
+      "comment_username": "PHZIN_KING",
+      "comment_user_id": null,
+      "isi_komentar": "Carak",
+      "waktu_komentar": "2 bulan lalu",
+      "scraped_at": "2026-12-06T17:40:12.366114"
+    },
+    {
+      "comment_id": "3a8a048920f33b6d",
+      "pin_id": "7cf15ce94be882b7",
+      "comment_username": "Abezabuzz🌷",
+      "comment_user_id": null,
+      "isi_komentar": "i am a big fan of gojo",
+      "waktu_komentar": "1 minggu lalu",
+      "scraped_at": "2026-12-06T17:40:12.366114"
+    },
+    {
+      "comment_id": "4f2eac351b90dbf6",
+      "pin_id": "7cf15ce94be882b7",
+      "comment_username": "Hani",
+      "comment_user_id": null,
+      "isi_komentar": "Permission to save",
+      "waktu_komentar": "7 bulan lalu",
+      "scraped_at": "2026-12-06T17:40:12.366114"
+    },
+    {
+      "comment_id": "9ce85835be6f4921",
+      "pin_id": "7cf15ce94be882b7",
+      "comment_username": "19810",
+      "comment_user_id": null,
+      "isi_komentar": "I love you 💓",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-06T17:40:12.366114"
+    },
+    {
+      "comment_id": "c252571d553b8421",
+      "pin_id": "7cf15ce94be882b7",
+      "comment_username": "CandyCane",
+      "comment_user_id": null,
+      "isi_komentar": "Awhh a collage of my beautiful bf (I wish bro 😭)",
+      "waktu_komentar": "2 minggu lalu",
+      "scraped_at": "2026-12-06T17:40:12.366114"
+    },
+    {
+      "comment_id": "bff50863dd2a8d42",
+      "pin_id": "7cf15ce94be882b7",
+      "comment_username": "soni",
+      "comment_user_id": null,
+      "isi_komentar": "I love animes👀 Love it! ❤",
+      "waktu_komentar": "7 bulan lalu",
+      "scraped_at": "2026-12-06T17:40:12.366114"
+    },
+    {
+      "comment_id": "362f832982c51b20",
+      "pin_id": "7cf15ce94be882b7",
+      "comment_username": "Madely",
+      "comment_user_id": null,
+      "isi_komentar": "¡Me encanta! ❤",
+      "waktu_komentar": "4 minggu lalu",
+      "scraped_at": "2026-12-06T17:40:12.366114"
+    },
+    {
+      "comment_id": "d870dc0d569ce025",
+      "pin_id": "7cf15ce94be882b7",
+      "comment_username": "plumiaanime",
+      "comment_user_id": null,
+      "isi_komentar": "Jujutsu kaisain j'aime beaucoup l'image",
+      "waktu_komentar": "4 bulan lalu",
+      "scraped_at": "2026-12-06T17:40:12.366114"
+    },
+    {
+      "comment_id": "49a1630bd597e46b",
+      "pin_id": "7cf15ce94be882b7",
+      "comment_username": "Brigitte",
+      "comment_user_id": null,
+      "isi_komentar": "🤗💛",
+      "waktu_komentar": "3 bulan lalu",
+      "scraped_at": "2026-12-06T17:40:12.366114"
     }
   ]
 }
