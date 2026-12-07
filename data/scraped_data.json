@@ -615,6 +615,20 @@
       "reaksi": "21",
       "jumlah_komentar": 3,
       "scraped_at": "2026-12-07T12:31:28.664539"
+    },
+    {
+      "pin_id": "a3dc986239717946",
+      "pin_url": null,
+      "keyword": "indonesia",
+      "judul": null,
+      "deskripsi": null,
+      "username": "ODEBA.id",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "36",
+      "jumlah_komentar": 6,
+      "scraped_at": "2026-12-07T12:31:54.393931"
     }
   ],
   "comments": [
@@ -2012,6 +2026,60 @@
       "isi_komentar": "❤❤❤❤❤❤🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩",
       "waktu_komentar": "1 bulan lalu",
       "scraped_at": "2026-12-07T12:31:32.861049"
+    },
+    {
+      "comment_id": "b93dc7120d615a4e",
+      "pin_id": "a3dc986239717946",
+      "comment_username": "Rifqi",
+      "comment_user_id": null,
+      "isi_komentar": "Izin menggunakan",
+      "waktu_komentar": "1 bulan lalu",
+      "scraped_at": "2026-12-07T12:31:58.983660"
+    },
+    {
+      "comment_id": "620554c4f1e298f5",
+      "pin_id": "a3dc986239717946",
+      "comment_username": "Sekret",
+      "comment_user_id": null,
+      "isi_komentar": "izin save",
+      "waktu_komentar": "5 bulan lalu",
+      "scraped_at": "2026-12-07T12:31:58.983660"
+    },
+    {
+      "comment_id": "cb4d0b9df118a331",
+      "pin_id": "a3dc986239717946",
+      "comment_username": "Cahyana",
+      "comment_user_id": null,
+      "isi_komentar": "Ijin ambil bg",
+      "waktu_komentar": "1 tahun lalu",
+      "scraped_at": "2026-12-07T12:31:58.983660"
+    },
+    {
+      "comment_id": "83663c565735636e",
+      "pin_id": "a3dc986239717946",
+      "comment_username": "Awit",
+      "comment_user_id": null,
+      "isi_komentar": "Ijin ambil kak",
+      "waktu_komentar": "1 tahun lalu",
+      "scraped_at": "2026-12-07T12:31:58.983660"
+    },
+    {
+      "comment_id": "557c0b76bbf1b49d",
+      "pin_id": "a3dc986239717946",
+      "comment_username": "Mecaell🙌🏻🌸",
+      "comment_user_id": null,
+      "isi_komentar": "Ijin ambil",
+      "waktu_komentar": "10 bulan lalu",
+      "scraped_at": "2026-12-07T12:31:58.983660"
+    },
+    {
+      "comment_id": "c35f3f9ae9a43538",
+      "pin_id": "a3dc986239717946",
+      "comment_username": "Andhika",
+      "comment_user_id": null,
+      "isi_komentar": "izin ambil",
+      "waktu_komentar": "11 bulan lalu",
+      "scraped_at": "2026-12-07T12:31:58.983660"
     }
   ]
 }
