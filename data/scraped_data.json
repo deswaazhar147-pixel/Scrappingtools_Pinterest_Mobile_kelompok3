@@ -671,6 +671,20 @@
       "reaksi": "2,8 rb",
       "jumlah_komentar": 52,
       "scraped_at": "2026-12-07T12:40:58.763078"
+    },
+    {
+      "pin_id": "acbcbf5107c9d7fe",
+      "pin_url": null,
+      "keyword": "ishowspeed",
+      "judul": null,
+      "deskripsi": null,
+      "username": "www.instagram.com",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "102",
+      "jumlah_komentar": 3,
+      "scraped_at": "2026-12-07T12:41:48.725656"
     }
   ],
   "comments": [
@@ -2266,6 +2280,24 @@
       "isi_komentar": "Good",
       "waktu_komentar": "2 minggu lalu",
       "scraped_at": "2026-12-07T12:41:03.754732"
+    },
+    {
+      "comment_id": "2fe9ff09706e99d7",
+      "pin_id": "acbcbf5107c9d7fe",
+      "comment_username": "Nate",
+      "comment_user_id": null,
+      "isi_komentar": "w seed ❤️🩹",
+      "waktu_komentar": "3 bulan lalu",
+      "scraped_at": "2026-12-07T12:41:53.315438"
+    },
+    {
+      "comment_id": "4222d7e453d5cd9b",
+      "pin_id": "acbcbf5107c9d7fe",
+      "comment_username": "Theodore",
+      "comment_user_id": null,
+      "isi_komentar": "w speed",
+      "waktu_komentar": "2 bulan lalu",
+      "scraped_at": "2026-12-07T12:41:53.315438"
     }
   ]
 }
