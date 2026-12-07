@@ -559,6 +559,20 @@
       "reaksi": "8",
       "jumlah_komentar": 0,
       "scraped_at": "2026-12-07T12:07:47.119090"
+    },
+    {
+      "pin_id": "ff46897195369a61",
+      "pin_url": null,
+      "keyword": "kota semarang",
+      "judul": "Kota Lama Semarang",
+      "deskripsi": null,
+      "username": "Yuk Traveling",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "4",
+      "jumlah_komentar": 2,
+      "scraped_at": "2026-12-07T12:07:54.489406"
     }
   ],
   "comments": [
@@ -1731,6 +1745,24 @@
       "isi_komentar": "Izin ambil kak",
       "waktu_komentar": "9 bulan lalu",
       "scraped_at": "2026-12-07T12:03:55.938242"
+    },
+    {
+      "comment_id": "6cf0157e3fede273",
+      "pin_id": "ff46897195369a61",
+      "comment_username": "Dwi",
+      "comment_user_id": null,
+      "isi_komentar": "Izin save",
+      "waktu_komentar": "9 bulan lalu",
+      "scraped_at": "2026-12-07T12:07:58.590222"
+    },
+    {
+      "comment_id": "983dc6ca4af164c5",
+      "pin_id": "ff46897195369a61",
+      "comment_username": "Yuk Traveling",
+      "comment_user_id": null,
+      "isi_komentar": "Silakan kak",
+      "waktu_komentar": "9 bulan lalu",
+      "scraped_at": "2026-12-07T12:07:58.590222"
     }
   ]
 }
