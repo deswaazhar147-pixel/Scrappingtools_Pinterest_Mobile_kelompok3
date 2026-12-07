@@ -769,6 +769,90 @@
       "reaksi": "426",
       "jumlah_komentar": 7,
       "scraped_at": "2026-12-07T12:44:11.063190"
+    },
+    {
+      "pin_id": "f678a8637febefd5",
+      "pin_url": null,
+      "keyword": "kucing",
+      "judul": null,
+      "deskripsi": null,
+      "username": "authu",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "992",
+      "jumlah_komentar": 62,
+      "scraped_at": "2026-12-07T16:02:37.374923"
+    },
+    {
+      "pin_id": "a2c15c130063d79b",
+      "pin_url": null,
+      "keyword": "kucing",
+      "judul": "Dunia Kucing Lucu dan Menggemaskan |",
+      "deskripsi": null,
+      "username": "s.shopee.co.id",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "8",
+      "jumlah_komentar": 1,
+      "scraped_at": "2026-12-07T16:03:40.574577"
+    },
+    {
+      "pin_id": "5b2c2d0b9dd72787",
+      "pin_url": null,
+      "keyword": "kucing",
+      "judul": null,
+      "deskripsi": null,
+      "username": "Ayse",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "3",
+      "jumlah_komentar": 0,
+      "scraped_at": "2026-12-07T16:04:01.822221"
+    },
+    {
+      "pin_id": "bb92bd728a10113b",
+      "pin_url": null,
+      "keyword": "anjing",
+      "judul": null,
+      "deskripsi": null,
+      "username": "aria",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "305",
+      "jumlah_komentar": 12,
+      "scraped_at": "2026-12-07T16:33:25.629768"
+    },
+    {
+      "pin_id": "315cf5f671d58bc0",
+      "pin_url": null,
+      "keyword": "anjing",
+      "judul": null,
+      "deskripsi": null,
+      "username": "viviiiiiii",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "24",
+      "jumlah_komentar": 1,
+      "scraped_at": "2026-12-07T16:34:28.772662"
+    },
+    {
+      "pin_id": "3677aa4f16a7de28",
+      "pin_url": null,
+      "keyword": "anjing",
+      "judul": "[Pet Wardrobe]Karnaval",
+      "deskripsi": null,
+      "username": "shopee.co.id",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": null,
+      "jumlah_komentar": null,
+      "scraped_at": "2026-12-07T16:34:48.832333"
     }
   ],
   "comments": [
@@ -2526,6 +2610,276 @@
       "isi_komentar": "no, slow. I don’t need this…. My mom is not homeless!!! 🎉🎉🎉🎉",
       "waktu_komentar": "5 bulan lalu",
       "scraped_at": "2026-12-07T12:44:16.519671"
+    },
+    {
+      "comment_id": "4b72870cb4363449",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "Erlina",
+      "comment_user_id": null,
+      "isi_komentar": "Aku suka sekali 😍 ijin repost ya kak",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "7fa3afa932763011",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "Asngad",
+      "comment_user_id": null,
+      "isi_komentar": "Ijin pakai kaka Suka! ❤",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "1bbf9d2492512aa4",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "ifaa",
+      "comment_user_id": null,
+      "isi_komentar": "Izin simpan ka",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "07f7f1cbd6feb1d4",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "syaira",
+      "comment_user_id": null,
+      "isi_komentar": "𝐋𝐮𝐜𝐮𝐧𝐲𝐚 𝐣𝐚𝐝𝐢 𝐤𝐚𝐧𝐠𝐞𝐧 𝐤𝐮𝐜𝐢𝐧𝐠 𝐚𝐤𝐮 𝐝𝐞𝐡𝐡....",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "d7e7e4e7b0d382c2",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "Aku",
+      "comment_user_id": null,
+      "isi_komentar": "Izin save ya kak 🙏🏻 buat template",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "090b8ae21e4be1a5",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "Khalisa",
+      "comment_user_id": null,
+      "isi_komentar": "Izin pakai ya kak",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "9d37ca76939b2b81",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "ummu",
+      "comment_user_id": null,
+      "isi_komentar": "izin pakai kak🙏🏻",
+      "waktu_komentar": "5 bulan lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "91a934346177c6e8",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "Crom",
+      "comment_user_id": null,
+      "isi_komentar": "izin sv foto",
+      "waktu_komentar": "4 bulan lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "3c06b882f26a6d0a",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "Naisyah",
+      "comment_user_id": null,
+      "isi_komentar": "Pinjam",
+      "waktu_komentar": "5 bulan lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "3d05c1ff6a186805",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "reginanta",
+      "comment_user_id": null,
+      "isi_komentar": "kak, izin pake gambarnya yaa",
+      "waktu_komentar": "2 bulan lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "07b0a70fd00fe3f6",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "Mariska assegaf",
+      "comment_user_id": null,
+      "isi_komentar": "Bawa aku kesurga bisa cing",
+      "waktu_komentar": "2 minggu lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "320a515dddee0da3",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "anak roblox",
+      "comment_user_id": null,
+      "isi_komentar": "izin unduh ya....",
+      "waktu_komentar": "2 bulan lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "73ddc43b03b15202",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "mandra",
+      "comment_user_id": null,
+      "isi_komentar": "izin simpan ka 👏",
+      "waktu_komentar": "1 bulan lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "4602d4607972ebd0",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "anak roblox",
+      "comment_user_id": null,
+      "isi_komentar": "eh sama aku iffa",
+      "waktu_komentar": "2 bulan lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "cd503f10ba40bbd6",
+      "pin_id": "f678a8637febefd5",
+      "comment_username": "Rasya",
+      "comment_user_id": null,
+      "isi_komentar": "lucu bangettttt",
+      "waktu_komentar": "3 minggu lalu",
+      "scraped_at": "2026-12-07T16:02:45.894984"
+    },
+    {
+      "comment_id": "f61913805e300fda",
+      "pin_id": "a2c15c130063d79b",
+      "comment_username": "XxMirayımmxX",
+      "comment_user_id": null,
+      "isi_komentar": "7821",
+      "waktu_komentar": "2 minggu lalu",
+      "scraped_at": "2026-12-07T16:03:45.821247"
+    },
+    {
+      "comment_id": "cfa22c307a03b2c7",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "shameka",
+      "comment_user_id": null,
+      "isi_komentar": "Love it! ❤️ Going to MOM 👩 ALEXANDRIA NELSON ALANDRIA NELSON 🇧🇷",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
+    },
+    {
+      "comment_id": "c2c2fd25ce1208e3",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "shameka",
+      "comment_user_id": null,
+      "isi_komentar": "I tried it! It came out PERRITO PUPPY",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
+    },
+    {
+      "comment_id": "2a920395cf6c975e",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "💖",
+      "comment_user_id": null,
+      "isi_komentar": "Is Ai",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
+    },
+    {
+      "comment_id": "e0510229be4b8b3c",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "Daughter",
+      "comment_user_id": null,
+      "isi_komentar": "For you 🥰",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
+    },
+    {
+      "comment_id": "285770ba351eaa3f",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "Shanelle",
+      "comment_user_id": null,
+      "isi_komentar": "Love it ❤️ Love it ❤️",
+      "waktu_komentar": "9 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
+    },
+    {
+      "comment_id": "40b473e49dd44a94",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "Daniela",
+      "comment_user_id": null,
+      "isi_komentar": "¡Me encanta! ❤ *Toca en Guardar* Isabella",
+      "waktu_komentar": "5 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
+    },
+    {
+      "comment_id": "c83d6d09c4a5eb12",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "Daughter",
+      "comment_user_id": null,
+      "isi_komentar": "أحببت ذلك! ❤ أحببت ذلك! ❤",
+      "waktu_komentar": "3 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
+    },
+    {
+      "comment_id": "cc8560cff1f4d521",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "Shanelle",
+      "comment_user_id": null,
+      "isi_komentar": "😍🥰😍🥰",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
+    },
+    {
+      "comment_id": "7d2360ce47492a99",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "Daniela",
+      "comment_user_id": null,
+      "isi_komentar": "🔥",
+      "waktu_komentar": "1 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
+    },
+    {
+      "comment_id": "0b628ab62b72b314",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "Tom's Furry Friends",
+      "comment_user_id": null,
+      "isi_komentar": "😍♥",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
+    },
+    {
+      "comment_id": "b318092dfcedd8d2",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "Salma",
+      "comment_user_id": null,
+      "isi_komentar": "أحببت ذلك! ❤ أحببت ذلك! ❤",
+      "waktu_komentar": "3 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
+    },
+    {
+      "comment_id": "7024ae8147d5a9fa",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "Tom's Furry Friends",
+      "comment_user_id": null,
+      "isi_komentar": "😍🥰😍🥰",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
+    },
+    {
+      "comment_id": "48d69986fcf3dd10",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "Mari",
+      "comment_user_id": null,
+      "isi_komentar": "🔥",
+      "waktu_komentar": "1 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
+    },
+    {
+      "comment_id": "7acfe09ec27e9422",
+      "pin_id": "bb92bd728a10113b",
+      "comment_username": "❤Ritaj❤",
+      "comment_user_id": null,
+      "isi_komentar": "😍♥",
+      "waktu_komentar": "6 bulan lalu",
+      "scraped_at": "2026-12-07T16:33:31.309492"
     }
   ]
 }
