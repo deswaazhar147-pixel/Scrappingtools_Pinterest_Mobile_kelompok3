@@ -531,6 +531,20 @@
       "reaksi": "4",
       "jumlah_komentar": 2,
       "scraped_at": "2026-12-07T12:03:29.969249"
+    },
+    {
+      "pin_id": "9369b1f1c03d366b",
+      "pin_url": null,
+      "keyword": "kota semarang",
+      "judul": "Kota Lama Semarang",
+      "deskripsi": null,
+      "username": "mputttt Ips",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "16",
+      "jumlah_komentar": 5,
+      "scraped_at": "2026-12-07T12:03:51.374127"
     }
   ],
   "comments": [
@@ -1658,6 +1672,51 @@
       "isi_komentar": "Silakan kak",
       "waktu_komentar": "9 bulan lalu",
       "scraped_at": "2026-12-07T12:03:34.792876"
+    },
+    {
+      "comment_id": "156a1e7a43d7b78c",
+      "pin_id": "9369b1f1c03d366b",
+      "comment_username": "Chanifa",
+      "comment_user_id": null,
+      "isi_komentar": "ijin ambil kak",
+      "waktu_komentar": "9 bulan lalu",
+      "scraped_at": "2026-12-07T12:03:55.938242"
+    },
+    {
+      "comment_id": "945d8a01e4d4a5bb",
+      "pin_id": "9369b1f1c03d366b",
+      "comment_username": "mikaylaShaja2",
+      "comment_user_id": null,
+      "isi_komentar": "Izin sv ka buat au",
+      "waktu_komentar": "3 bulan lalu",
+      "scraped_at": "2026-12-07T12:03:55.938242"
+    },
+    {
+      "comment_id": "fafa5da18b073f2c",
+      "pin_id": "9369b1f1c03d366b",
+      "comment_username": "Rizky",
+      "comment_user_id": null,
+      "isi_komentar": "izin ya kak aku post wa",
+      "waktu_komentar": "10 bulan lalu",
+      "scraped_at": "2026-12-07T12:03:55.938242"
+    },
+    {
+      "comment_id": "a40c64eefa566b2a",
+      "pin_id": "9369b1f1c03d366b",
+      "comment_username": "Hasna",
+      "comment_user_id": null,
+      "isi_komentar": "izin ambil kk",
+      "waktu_komentar": "7 bulan lalu",
+      "scraped_at": "2026-12-07T12:03:55.938242"
+    },
+    {
+      "comment_id": "7c5e22a34304aca4",
+      "pin_id": "9369b1f1c03d366b",
+      "comment_username": "reaa_",
+      "comment_user_id": null,
+      "isi_komentar": "Izin ambil kak",
+      "waktu_komentar": "9 bulan lalu",
+      "scraped_at": "2026-12-07T12:03:55.938242"
     }
   ]
 }
