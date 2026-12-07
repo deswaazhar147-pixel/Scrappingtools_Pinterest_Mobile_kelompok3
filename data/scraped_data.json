@@ -601,6 +601,20 @@
       "reaksi": "82",
       "jumlah_komentar": 18,
       "scraped_at": "2026-12-07T12:30:27.439546"
+    },
+    {
+      "pin_id": "dd2541a929426805",
+      "pin_url": null,
+      "keyword": "indonesia",
+      "judul": "Indonesia Flag Vector.Illustration of Indonesia Flag Stock Vector - Illustration of vectorillustration, patriotic: 123294039",
+      "deskripsi": null,
+      "username": "www.dreamstime.com",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "21",
+      "jumlah_komentar": 3,
+      "scraped_at": "2026-12-07T12:31:28.664539"
     }
   ],
   "comments": [
@@ -1971,6 +1985,33 @@
       "isi_komentar": "I love you",
       "waktu_komentar": "3 minggu lalu",
       "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "67c9979eef4e91e1",
+      "pin_id": "dd2541a929426805",
+      "comment_username": "Ych__CH",
+      "comment_user_id": null,
+      "isi_komentar": "Bagus 🔥",
+      "waktu_komentar": "2 tahun lalu",
+      "scraped_at": "2026-12-07T12:31:32.861049"
+    },
+    {
+      "comment_id": "515b192833b4ff62",
+      "pin_id": "dd2541a929426805",
+      "comment_username": "hoonnie~🎀",
+      "comment_user_id": null,
+      "isi_komentar": "sawit",
+      "waktu_komentar": "1 bulan lalu",
+      "scraped_at": "2026-12-07T12:31:32.861049"
+    },
+    {
+      "comment_id": "499a98913ae8a22e",
+      "pin_id": "dd2541a929426805",
+      "comment_username": "🎃☆[Halloween]☆🎃",
+      "comment_user_id": null,
+      "isi_komentar": "❤❤❤❤❤❤🇮🇩🇮🇩🇮🇩🇮🇩🇮🇩",
+      "waktu_komentar": "1 bulan lalu",
+      "scraped_at": "2026-12-07T12:31:32.861049"
     }
   ]
 }
