@@ -685,6 +685,20 @@
       "reaksi": "102",
       "jumlah_komentar": 3,
       "scraped_at": "2026-12-07T12:41:48.725656"
+    },
+    {
+      "pin_id": "45467011fb56bfe3",
+      "pin_url": null,
+      "keyword": "ishowspeed",
+      "judul": "Speed Jawa",
+      "deskripsi": null,
+      "username": "Muelsyse",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "37",
+      "jumlah_komentar": 1,
+      "scraped_at": "2026-12-07T12:42:08.411714"
     }
   ],
   "comments": [
@@ -2298,6 +2312,15 @@
       "isi_komentar": "w speed",
       "waktu_komentar": "2 bulan lalu",
       "scraped_at": "2026-12-07T12:41:53.315438"
+    },
+    {
+      "comment_id": "961c52cedb62eafc",
+      "pin_id": "45467011fb56bfe3",
+      "comment_username": "meme campor",
+      "comment_user_id": null,
+      "isi_komentar": "petualangan robot jawa x orang bule",
+      "waktu_komentar": "1 tahun lalu",
+      "scraped_at": "2026-12-07T12:42:13.205378"
     }
   ]
 }
