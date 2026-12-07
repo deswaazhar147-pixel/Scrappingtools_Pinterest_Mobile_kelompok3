@@ -741,6 +741,20 @@
       "reaksi": "1",
       "jumlah_komentar": 0,
       "scraped_at": "2026-12-07T12:43:11.248657"
+    },
+    {
+      "pin_id": "78f0bcfb0065b95f",
+      "pin_url": null,
+      "keyword": "ishowspeed",
+      "judul": "speed meme 😭😭😭",
+      "deskripsi": null,
+      "username": "‎",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "1,5 rb",
+      "jumlah_komentar": 34,
+      "scraped_at": "2026-12-07T12:43:24.115064"
     }
   ],
   "comments": [
@@ -2363,6 +2377,96 @@
       "isi_komentar": "petualangan robot jawa x orang bule",
       "waktu_komentar": "1 tahun lalu",
       "scraped_at": "2026-12-07T12:42:13.205378"
+    },
+    {
+      "comment_id": "908918998b5553f4",
+      "pin_id": "78f0bcfb0065b95f",
+      "comment_username": "naomi",
+      "comment_user_id": null,
+      "isi_komentar": "when hb lowkirkenuinely gets degloved by scp wish i knew",
+      "waktu_komentar": "11 bulan lalu",
+      "scraped_at": "2026-12-07T12:43:29.901212"
+    },
+    {
+      "comment_id": "2b53fa37684defda",
+      "pin_id": "78f0bcfb0065b95f",
+      "comment_username": "ayato",
+      "comment_user_id": null,
+      "isi_komentar": "here before it gets kirkfied",
+      "waktu_komentar": "11 bulan lalu",
+      "scraped_at": "2026-12-07T12:43:29.901212"
+    },
+    {
+      "comment_id": "baaf888055a3a968",
+      "pin_id": "78f0bcfb0065b95f",
+      "comment_username": "ben_schulte_23",
+      "comment_user_id": null,
+      "isi_komentar": "what could he POSSIBLY be that scared of?",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-07T12:43:29.901212"
+    },
+    {
+      "comment_id": "84577d87f0f4614b",
+      "pin_id": "78f0bcfb0065b95f",
+      "comment_username": "Dara 69",
+      "comment_user_id": null,
+      "isi_komentar": "Aku padahal udah pencet simpan loh 🤬👿",
+      "waktu_komentar": "7 bulan lalu",
+      "scraped_at": "2026-12-07T12:43:29.901212"
+    },
+    {
+      "comment_id": "503b6f26794d50fc",
+      "pin_id": "78f0bcfb0065b95f",
+      "comment_username": "Dara 69",
+      "comment_user_id": null,
+      "isi_komentar": "Kok gak bisa sih 😡",
+      "waktu_komentar": "7 bulan lalu",
+      "scraped_at": "2026-12-07T12:43:29.901212"
+    },
+    {
+      "comment_id": "335f0a77e016a1bf",
+      "pin_id": "78f0bcfb0065b95f",
+      "comment_username": "mu4hdun",
+      "comment_user_id": null,
+      "isi_komentar": "me when invincible s4 ep5",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-07T12:43:29.901212"
+    },
+    {
+      "comment_id": "faade52ff4035c9e",
+      "pin_id": "78f0bcfb0065b95f",
+      "comment_username": "⫸--Miss Kuromi!!-⫷",
+      "comment_user_id": null,
+      "isi_komentar": "8/8/95 iykyk",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-07T12:43:29.901212"
+    },
+    {
+      "comment_id": "fb8be55523425c28",
+      "pin_id": "78f0bcfb0065b95f",
+      "comment_username": "meatantics",
+      "comment_user_id": null,
+      "isi_komentar": "me when I hear my annoying ass dog sniffing at my door",
+      "waktu_komentar": "10 bulan lalu",
+      "scraped_at": "2026-12-07T12:43:29.901212"
+    },
+    {
+      "comment_id": "577fac428d7ad360",
+      "pin_id": "78f0bcfb0065b95f",
+      "comment_username": "misterinformation",
+      "comment_user_id": null,
+      "isi_komentar": "I love how expressive this man is",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-07T12:43:29.901212"
+    },
+    {
+      "comment_id": "a4bb36b4486a2bae",
+      "pin_id": "78f0bcfb0065b95f",
+      "comment_username": "Rital_riam402",
+      "comment_user_id": null,
+      "isi_komentar": "''",
+      "waktu_komentar": "11 bulan lalu",
+      "scraped_at": "2026-12-07T12:43:29.901212"
     }
   ]
 }
