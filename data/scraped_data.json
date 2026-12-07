@@ -587,6 +587,20 @@
       "reaksi": "16",
       "jumlah_komentar": 5,
       "scraped_at": "2026-12-07T12:08:16.781195"
+    },
+    {
+      "pin_id": "63c06a0099a43769",
+      "pin_url": null,
+      "keyword": "indonesia",
+      "judul": null,
+      "deskripsi": null,
+      "username": null,
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "82",
+      "jumlah_komentar": 18,
+      "scraped_at": "2026-12-07T12:30:27.439546"
     }
   ],
   "comments": [
@@ -1822,6 +1836,141 @@
       "isi_komentar": "Izin ambil kak",
       "waktu_komentar": "9 bulan lalu",
       "scraped_at": "2026-12-07T12:08:21.009997"
+    },
+    {
+      "comment_id": "b3b82e2d14c9817d",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "Puput",
+      "comment_user_id": null,
+      "isi_komentar": "Kak aku mau boleh ambil pro gak?",
+      "waktu_komentar": "3 minggu lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "05c13b748a0c1b28",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "nur",
+      "comment_user_id": null,
+      "isi_komentar": "izin simpan, thanks",
+      "waktu_komentar": "3 tahun lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "d082ee57790340ee",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "Alika nitya",
+      "comment_user_id": null,
+      "isi_komentar": "bagus bngt",
+      "waktu_komentar": "1 tahun lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "30b69b6928672588",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "helsa",
+      "comment_user_id": null,
+      "isi_komentar": "Izin ambil buat konten",
+      "waktu_komentar": "8 bulan lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "855849a36c0765b3",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "echiii",
+      "comment_user_id": null,
+      "isi_komentar": "izin simpan makasi",
+      "waktu_komentar": "4 bulan lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "75cba2a54cf7d612",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "bunnmey",
+      "comment_user_id": null,
+      "isi_komentar": "Izin simpan makas",
+      "waktu_komentar": "1 tahun lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "6f47fb924fa6d40a",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "Ammm",
+      "comment_user_id": null,
+      "isi_komentar": "izin simpan ya",
+      "waktu_komentar": "10 bulan lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "b69db5762cf3700a",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "𝑛𝑒𝑡𝑎𝑎",
+      "comment_user_id": null,
+      "isi_komentar": "Izin simpan",
+      "waktu_komentar": "1 tahun lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "9e4c1e0d788f97e1",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "afifah",
+      "comment_user_id": null,
+      "isi_komentar": "Kak minta ya fotonya",
+      "waktu_komentar": "4 bulan lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "c9cbd3403fc5d096",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "ronanaa.finds",
+      "comment_user_id": null,
+      "isi_komentar": "Izin pakai terimakasih kak",
+      "waktu_komentar": "5 bulan lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "12f8b952f4bb169c",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "Siti",
+      "comment_user_id": null,
+      "isi_komentar": "izin download yaa🙏🏼",
+      "waktu_komentar": "5 bulan lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "b3529352a6b8a52a",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "kayësha",
+      "comment_user_id": null,
+      "isi_komentar": "ptu, tysm",
+      "waktu_komentar": "5 bulan lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "70af1ba76e789b6a",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "Muhamad",
+      "comment_user_id": null,
+      "isi_komentar": "Izin save",
+      "waktu_komentar": "3 bulan lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "de4d037b1fe3d2f4",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "azela",
+      "comment_user_id": null,
+      "isi_komentar": "ptu, tysm",
+      "waktu_komentar": "3 bulan lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
+    },
+    {
+      "comment_id": "24c56998d457708c",
+      "pin_id": "63c06a0099a43769",
+      "comment_username": "cherya",
+      "comment_user_id": null,
+      "isi_komentar": "I love you",
+      "waktu_komentar": "3 minggu lalu",
+      "scraped_at": "2026-12-07T12:30:32.713523"
     }
   ]
 }
