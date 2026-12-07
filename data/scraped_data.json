@@ -629,6 +629,20 @@
       "reaksi": "36",
       "jumlah_komentar": 6,
       "scraped_at": "2026-12-07T12:31:54.393931"
+    },
+    {
+      "pin_id": "f23d5982211a756a",
+      "pin_url": null,
+      "keyword": "ishowspeed",
+      "judul": null,
+      "deskripsi": null,
+      "username": "Drei",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "130",
+      "jumlah_komentar": 4,
+      "scraped_at": "2026-12-07T12:40:14.274742"
     }
   ],
   "comments": [
@@ -2080,6 +2094,42 @@
       "isi_komentar": "izin ambil",
       "waktu_komentar": "11 bulan lalu",
       "scraped_at": "2026-12-07T12:31:58.983660"
+    },
+    {
+      "comment_id": "cf2b73bc0b156edb",
+      "pin_id": "f23d5982211a756a",
+      "comment_username": "Gheramie",
+      "comment_user_id": null,
+      "isi_komentar": "Are you Dio brando?",
+      "waktu_komentar": "1 bulan lalu",
+      "scraped_at": "2026-12-07T12:40:19.536279"
+    },
+    {
+      "comment_id": "f0860f9f4a425895",
+      "pin_id": "f23d5982211a756a",
+      "comment_username": "Sixten",
+      "comment_user_id": null,
+      "isi_komentar": "PLS SPEED I NEED THIS",
+      "waktu_komentar": "2 minggu lalu",
+      "scraped_at": "2026-12-07T12:40:19.536279"
+    },
+    {
+      "comment_id": "09777677d75b3517",
+      "pin_id": "f23d5982211a756a",
+      "comment_username": "lagu fairplay",
+      "comment_user_id": null,
+      "isi_komentar": "Biggest meme",
+      "waktu_komentar": "5 hari lalu",
+      "scraped_at": "2026-12-07T12:40:19.536279"
+    },
+    {
+      "comment_id": "0dd063b1549265c8",
+      "pin_id": "f23d5982211a756a",
+      "comment_username": "∆★Trix~★∆",
+      "comment_user_id": null,
+      "isi_komentar": "AURA",
+      "waktu_komentar": "1 bulan lalu",
+      "scraped_at": "2026-12-07T12:40:19.536279"
     }
   ]
 }
