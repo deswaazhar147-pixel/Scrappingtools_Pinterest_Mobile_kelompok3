@@ -755,6 +755,20 @@
       "reaksi": "1,5 rb",
       "jumlah_komentar": 34,
       "scraped_at": "2026-12-07T12:43:24.115064"
+    },
+    {
+      "pin_id": "d0c1d5f01040f9f9",
+      "pin_url": null,
+      "keyword": "ishowspeed",
+      "judul": null,
+      "deskripsi": null,
+      "username": "Allison 💗",
+      "user_id": null,
+      "board": null,
+      "tanggal": null,
+      "reaksi": "426",
+      "jumlah_komentar": 7,
+      "scraped_at": "2026-12-07T12:44:11.063190"
     }
   ],
   "comments": [
@@ -2467,6 +2481,51 @@
       "isi_komentar": "''",
       "waktu_komentar": "11 bulan lalu",
       "scraped_at": "2026-12-07T12:43:29.901212"
+    },
+    {
+      "comment_id": "550588b4703203ca",
+      "pin_id": "d0c1d5f01040f9f9",
+      "comment_username": "Nur",
+      "comment_user_id": null,
+      "isi_komentar": "permission to use it, thanks",
+      "waktu_komentar": "4 bulan lalu",
+      "scraped_at": "2026-12-07T12:44:16.519671"
+    },
+    {
+      "comment_id": "69546ac9d7657833",
+      "pin_id": "d0c1d5f01040f9f9",
+      "comment_username": "Nurul",
+      "comment_user_id": null,
+      "isi_komentar": "Izin",
+      "waktu_komentar": "10 bulan lalu",
+      "scraped_at": "2026-12-07T12:44:16.519671"
+    },
+    {
+      "comment_id": "85aa1fb84a766178",
+      "pin_id": "d0c1d5f01040f9f9",
+      "comment_username": "naya's alter ego",
+      "comment_user_id": null,
+      "isi_komentar": "Ptu, thanks!",
+      "waktu_komentar": "1 minggu lalu",
+      "scraped_at": "2026-12-07T12:44:16.519671"
+    },
+    {
+      "comment_id": "05a43f6b295ae5dd",
+      "pin_id": "d0c1d5f01040f9f9",
+      "comment_username": "Douglas",
+      "comment_user_id": null,
+      "isi_komentar": "Slk",
+      "waktu_komentar": "1 bulan lalu",
+      "scraped_at": "2026-12-07T12:44:16.519671"
+    },
+    {
+      "comment_id": "84641c6400308457",
+      "pin_id": "d0c1d5f01040f9f9",
+      "comment_username": "orlvsdybu4h7",
+      "comment_user_id": null,
+      "isi_komentar": "no, slow. I don’t need this…. My mom is not homeless!!! 🎉🎉🎉🎉",
+      "waktu_komentar": "5 bulan lalu",
+      "scraped_at": "2026-12-07T12:44:16.519671"
     }
   ]
 }
