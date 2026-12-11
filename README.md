@@ -108,3 +108,6 @@ STI Kelompok 3/
 
 ## 📄 Dokumen Spesifikasi
 Rincian kebutuhan fungsional dan skema data dapat dilihat di [docs/PRD.md](docs/PRD.md).
+
+Note:
+Saya Suka cara persentasi dan scriptnya, lengkap. Mantap :)
